@@ -1,0 +1,78 @@
+* {
+    /* 盒模型 */
+    box-sizing: border-box;
+    /* 删除边框 */
+    margin: 0;
+}
+
+.calculator {
+    background-color: #f2f2f2;
+    padding: 20px;
+    max-width: 400px;
+    /* 居中 */
+    margin: 0 auto;
+    border: solid 1px #ccc;
+    /* 设置阴影 偏移量 扩散半径 阴影颜色 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    margin-top: 40px;
+}
+
+#result{
+    width: 100%;
+    padding: 15px;
+    /* 字体大小 */
+    font-size: 24px;
+    /* 无边框 */
+    border: none;
+    /* 内部阴影 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3) inset;
+    /* 设置边角弧度 */
+    border-radius: 5px ;
+
+}
+
+.buttons {
+    /* 该元素的行为类似块级元素并且根据网格模型布局它的内容 */
+    display: grid;
+    /* 等分成四份 */
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 10px ;
+    margin-top: 20px ;
+}
+
+button { 
+    padding: 10px;
+    font-size: 24px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3) ;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+} 
+
+/* 设置悬停效果 */
+button:hover {
+    background-color: #ddd;
+}
+
+.clear {
+    background-color: #ff4136;
+    color: #fff;
+}
+
+.number,.decimal {  
+    background-color: #fff;
+    color: #333;
+}
+
+.operator{
+    background-color: #0074d9;
+    color: #fff;
+}
+
+.equals {
+    background-color: #01ff07;
+    grid-row: span 3;
+    color: #fff;
+}
