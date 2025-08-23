@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮动布局练习</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .leftfix {
+            float: left;
+        }
+        .rightfix {
+            float:right
+        }
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+        div {
+            text-align: center;
+            margin: 10;
+        }
+        #one {
+            width: 960px;
+            background-color: write;
+            margin: 0 auto;
+        }
+        .top {
+            height: 198px;
+            width: 368px;
+            background-color: #fff;
+            line-height: 100px;
+            border: 1px solid #000;
+            
+        }
+        .bottom {
+            height: 198px;
+            width: 178px;
+            background-color: #fff;
+            line-height: 100px;
+            border: 1px solid #000;
+        }
+        .right {
+            height: 128px;
+            width: 198px;
+            background-color: #fff;
+            line-height: 100px;
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+<body>
+    <div id="one">
+
+        <div class="clearfix" >
+            <div class="leftfix" style="height: 80px; width: 200px; background-color: #ccc;line-height: 80px;">logo</div>
+            <div class="leftfix" style="height: 80px; width: 540px; background-color: #ccc;line-height: 80px;margin: 0 10px;">banner1</div>
+            <div class="leftfix" style="height: 80px; width: 200px; background-color: #ccc;line-height: 80px;">banner2</div>
+        </div>
+        <!-- 菜单 -->
+        <div style="height: 30px;background-color: #ccc; margin: 10px 0;line-height: 30px;">菜单</div>
+        <!-- 内容 -->
+        <div class="content clearfix ">
+            <!-- 左侧 -->
+            <div class="leftfix">
+                <div class="clearfix">
+                    <div class="top leftfix" style="margin: 0 10px 0 0;">栏目一</div>
+                    <div class="top leftfix" >栏目二</div>
+                </div>
+                <div class="clearfix">
+                    <div class="bottom leftfix" style="margin: 10px 0;">栏目三</div>
+                    <div class="bottom leftfix" style="margin: 10px 10px;">栏目四</div>
+                    <div class="bottom leftfix" style="margin: 10px 10px 0 0;">栏目五</div>
+                    <div class="bottom leftfix" style="margin: 10px 0;">栏目六</div>
+                </div>
+            </div>
+            
+            <!-- <div class="rightfix" style="width: 200px;">
+                <div class="clearfix">
+                    <div class="right rightfix">栏目七</div>
+                    <div class="right rightfix" style=" margin: 10px 0;">栏目八</div>
+                    <div class="right rightfix">栏目九</div>
+                </div>
+            </div> -->
+
+            <div class="rightfix">
+                <div class="right ">栏目七</div>
+                <div class="right " style=" margin: 10px 0;">栏目八</div>
+                <div class="right ">栏目九</div>
+            </div>
+        </div>
+        <div style="height: 60px;background-color: #ccc ;line-height: 60px;">页脚</div>
+    </div>
+</body>
+</html>

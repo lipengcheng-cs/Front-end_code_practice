@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>解决浮动影响</title>
+    <style>
+        .outer {
+            width: 500px;
+            background-color: gray;
+            border: 1px solid black;
+            /* 第一种 */
+            /* height: 122px; */
+            /* 第二种 */
+            /* float: left; */
+            /* 第三种 */
+            /* overflow: scroll; */
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: skyblue;
+            border: 1px solid black;
+            margin: 10px;
+        }
+        .box1 {
+            float: left;
+        }
+        .box2 {
+            float: left;
+        }
+        .box3 {
+            float: left;
+        }
+        .box4 {
+            float: left;
+            /* 第四种 清楚影响
+            clear:both */
+        }
+        .outer div:last-child{
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div></div>
+    </div>
+</body>
+</html>
