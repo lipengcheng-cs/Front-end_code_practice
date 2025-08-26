@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>粘性定位</title>
+    <!-- 可以和浮动一起设置 -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            height: 2000px;
+        }
+        .header {
+            height: 100px;
+            background-color: lightcoral;
+            text-align: center;
+            line-height: 100px;
+            font-size: 24px;
+        }
+        .content {
+            background-color: grey;
+            font-size: 24px;
+        }
+        .first {
+            background-color: lightblue;
+            font-size: 40px;
+            position: sticky;
+            /* 参考点是最后一个有滚动条的祖先元素 */
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部 -->
+    <div class="header">头部</div>
+    <!-- 内容区域 -->
+    <div class="content">
+        <div class="item">
+            <div class="first">A</div>
+            <div>A1</div>
+            <div>A2</div>
+            <div>A3</div>
+            <div>A4</div>
+            <div>A5</div>
+        </div>
+        <div class="item">
+            <div class="first">B</div>
+            <div>B1</div>
+            <div>B2</div>
+            <div>B3</div>
+            <div>B4</div>
+            <div>B5</div>
+        </div>
+        <div class="item">
+            <div class="first">C</div>
+            <div>C1</div>
+            <div>C2</div>
+            <div>C3</div>
+            <div>C4</div>
+            <div>C5</div>
+        </divB
+    </div>
+</body>
+</html>

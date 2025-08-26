@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绝对定位</title>
+        <style>
+        .outer {
+            width: 500px;
+            background-color: skyblue;
+            border: 1px solid black;
+            padding: 20px;
+            position: relative;
+        }
+        .box {
+            width: 200px;
+            height: 200px;
+        }
+        .box1{
+            background-color: lightgreen;
+        }
+        .box2 {
+            background-color: lightcoral;
+            /* 绝对定位脱离文档流 在后面之上 不影响文字 */
+            /* 参考点是包含它的第一个定位祖先元素 */
+            /* 子元素绝对定位时 祖先元素必须定位 */
+            position: absolute;
+            top: 220px;
+            left: 20px;
+            /* 绝对定位可以和margin一起使用 */
+            /* 定位元素可以设置宽高 */
+            margin-left: 50px;
+        }
+        .box3 {
+            background-color: lightgoldenrodyellow;
+        }
+        .outer:hover .box2 {
+            left:50px
+
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+</body>
+</html>
