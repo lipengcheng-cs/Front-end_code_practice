@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background-clip</title>
+    <style>
+        .box1 {
+            width: 400px;
+            height: 400px;
+            background-color: skyblue;
+            margin: 0 auto;
+            font-size: 40px;
+            padding: 50px;
+            border: 50px dashed red;
+            
+            background-image: url('../images/bg02.jpg');
+            background-repeat: no-repeat;
+            /* 超出padding的背景不呈现 */
+            background-clip:padding-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">hello</div>
+</body>
+</html>

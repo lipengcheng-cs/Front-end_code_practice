@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background-size</title>
+    <style>
+        div {
+            width: 300px;
+            height: 300px;
+            border: 1px solid black;
+            background-image: url(../images/bg03.jpg);
+            /* 一张图填充满，会改变比例 */
+            background-size: 100% 100%;
+            /* 完整呈现图片 */
+            background-size:contain;
+            /* 对齐小的长或宽，丢弃部分的图片 */
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>
