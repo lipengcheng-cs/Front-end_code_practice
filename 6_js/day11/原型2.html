@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>原型2</title>
+    <script>
+        function MyClass(){
+
+        }
+        // 向MyClass中添加一个name属性
+        MyClass.prototype.name = "原型"
+
+        var mc = new MyClass();
+        
+        console.log(mc.name);
+
+        console.log("name" in mc);
+
+        alert(mc.hasOwnProperty("name"))
+        // 有原型的原型，原型的原型的原型为空 
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

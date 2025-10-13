@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>构造函数</title>
+    <script>
+        // 创建一个构造函数
+        function Person(){
+            this.name = "孙悟空";
+        }
+        // 构造函数和普通函数的区别是调用方式不同
+        // 普通函数直接调用，构造函数，需要new关键字调用
+        var per = new Person();
+
+        // 使用同一个构造函数创建的对象是一类
+
+        // 使用instanceof可以检查一个对象是否是一个类的实例
+        console.log(per instanceof Person );
+        alert(per instanceof Person );
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
